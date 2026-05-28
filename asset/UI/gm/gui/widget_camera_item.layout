@@ -1,0 +1,32 @@
+<GUILayout version="4">
+    <Window name="Root" type="DefaultWindow">
+        <Property name="Area" value="{{0,0},{0,0},{0,200},{0,40}}"/>
+        <Window name="node_background" type="WindowsLook/Button">
+            <Property name="Area" value="{{0,0},{0,0},{1,0},{1,0}}"/>
+            <Property name="NormalImage" value="gameres|asset/Texture/Gui/button_green_nor.png"/>
+            <Property name="Text" value=""/>
+            <Property name="PushedImage" value="gameres|asset/Texture/Gui/button_green_act.png"/>
+            <Property name="HoverImage" value="gameres|asset/Texture/Gui/button_green_nor.png"/>
+        </Window>
+
+        <Window name="pos_text" type="StaticText">
+            <Property name="Area" value="{{0,10},{0,5},{0.8,0},{0,20}}"/> 
+            <Property name="Text" value="Позиция: 23, 23, 23"/>
+            <Property name="HorzFormatting" value="LeftAligned"/>
+            <Property name="FrameEnabled" value="false"/>
+            <Property name="BackgroundEnabled" value="false"/>
+        </Window>
+
+        <Window name="rotate_text" type="StaticText">
+            <Property name="Area" value="{{0,10},{0,20},{0.8,0},{0,35}}"/>
+            <Property name="Text" value="Поворот: 3, 3, 3"/>
+            <Property name="HorzFormatting" value="LeftAligned"/>
+            <Property name="FrameEnabled" value="false"/>
+            <Property name="BackgroundEnabled" value="false"/>
+        </Window>
+
+        <Window name="delete_btn" type="WindowsLook/Button">
+            <Property name="Area" value="{{0,170},{0,5},{0,195},{0,35}}"/> <Property name="Text" value="X"/>
+            <Property name="PushedTextColour" value="FFFF0000"/> </Window>
+    </Window>
+</GUILayout>

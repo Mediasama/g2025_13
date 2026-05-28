@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GUILayout version="4">
+    <Window name="Root" type="DefaultWindow">
+        <Property name="Area" value="{{0,0},{0,0},{1,0},{1,0}}"/>
+        <Property name="MaxSize" value="{{9999,0},{9999,0}}"/>
+        <Property name="HorizontalAlignment" value="Centre"/>
+        <Property name="VerticalAlignment" value="Centre"/>
+        <Property name="Alpha" value="0.99"/>
+        <Property name="ClippedByParent" value="false"/>
+        <Property name="MousePassThroughEnabled" value="true"/>
+
+        <Window name="nodePanel" type="DefaultWindow">
+            <Property name="Area" value="{{0,0},{0,0},{0.25,0},{1,0}}"/>
+            <Property name="Text" value=""/>
+            <Property name="AlwaysOnTop" value="true"/>
+            
+            <Window name="pointListText" type="StaticText">
+                <Property name="Area" value="{{0,10},{0,10},{1,-10},{0,40}}"/>
+                <Property name="Text" value="Список точек"/>
+                <Property name="TextColours" value="tl:FFFFD700 tr:FFFFD700 bl:FFFFD700 br:FFFFD700"/> <Property name="FrameEnabled" value="false"/>
+                <Property name="BackgroundEnabled" value="false"/>
+                <Property name="HorzFormatting" value="CentreAligned"/>
+            </Window>
+
+            <Window name="nodeScroll" type="ScrollablePane">
+                <Property name="Area" value="{{0,10},{0,45},{1,-10},{0.5,0}}"/>
+                <Property name="ContentArea" value="l:0 t:0 r:0 b:0"/>
+                <Property name="HorzStepSize" value="0.1"/>
+                <Property name="VertStepSize" value="0.1"/>
+                
+                <Window name="pointList" type="StaticText">
+                     <Property name="Area" value="{{0,0},{0,0},{1,0},{1,0}}"/> <Property name="FrameEnabled" value="true"/>
+                </Window>
+            </Window>
+
+            <Window name="addNode" type="Button">
+                <Property name="Area" value="{{0,10},{0.5,10},{0.5,-5},{0.5,50}}"/>
+                <Property name="Text" value="Добавить"/>
+            </Window>
+
+            <Window name="delNode" type="Button">
+                <Property name="Area" value="{{0.5,5},{0.5,10},{1,-10},{0.5,50}}"/>
+                <Property name="Text" value="Удалить"/>
+            </Window>
+
+            <Window name="posText" type="StaticText">
+                <Property name="Area" value="{{0,10},{0.55,10},{1,-10},{0.55,40}}"/>
+                <Property name="Text" value="Позиция (XYZ)"/>
+                <Property name="FrameEnabled" value="false"/>
+                <Property name="HorzFormatting" value="CentreAligned"/>
+            </Window>
+            
+            <Window name="posX" type="Editbox">
+                <Property name="Area" value="{{0,10},{0.55,45},{0.3,0},{0.55,75}}"/>
+            </Window>
+            <Window name="posY" type="Editbox">
+                <Property name="Area" value="{{0.33,0},{0.55,45},{0.63,0},{0.55,75}}"/>
+            </Window>
+            <Window name="posZ" type="Editbox">
+                <Property name="Area" value="{{0.66,0},{0.55,45},{1,-10},{0.55,75}}"/>
+            </Window>
+
+            <Window name="rotText" type="StaticText">
+                <Property name="Area" value="{{0,10},{0.6,10},{1,-10},{0.6,40}}"/>
+                <Property name="Text" value="Поворот (XYZ)"/>
+                <Property name="FrameEnabled" value="false"/>
+                <Property name="HorzFormatting" value="CentreAligned"/>
+            </Window>
+
+            <Window name="rotX" type="Editbox">
+                <Property name="Area" value="{{0,10},{0.6,45},{0.3,0},{0.6,75}}"/>
+            </Window>
+            <Window name="rotY" type="Editbox">
+                <Property name="Area" value="{{0.33,0},{0.6,45},{0.63,0},{0.6,75}}"/>
+            </Window>
+            <Window name="rotZ" type="Editbox">
+                <Property name="Area" value="{{0.66,0},{0.6,45},{1,-10},{0.6,75}}"/>
+            </Window>
+            
+            <Window name="timeText" type="StaticText">
+                <Property name="Area" value="{{0,10},{0.65,10},{0.4,0},{0.65,40}}"/>
+                <Property name="Text" value="Время:"/>
+                <Property name="FrameEnabled" value="false"/>
+                <Property name="HorzFormatting" value="RightAligned"/>
+            </Window>
+             <Window name="timeEdit" type="Editbox">
+                <Property name="Area" value="{{0.45,0},{0.65,10},{0.9,-10},{0.65,40}}"/>
+            </Window>
+
+        </Window> <Window name="filePanel" type="DefaultWindow">
+            <Property name="Area" value="{{0.80,0},{0,0},{1,0},{1,0}}"/> <Property name="AlwaysOnTop" value="true"/>
+
+            <Window name="fileText" type="StaticText">
+                <Property name="Area" value="{{0,10},{0,10},{1,-10},{0,40}}"/>
+                <Property name="Text" value="Файлы"/>
+                <Property name="TextColours" value="tl:FFFFD700 tr:FFFFD700 bl:FFFFD700 br:FFFFD700"/>
+                <Property name="FrameEnabled" value="false"/>
+                <Property name="HorzFormatting" value="CentreAligned"/>
+            </Window>
+
+            <Window name="fileList" type="Listbox">
+                <Property name="Area" value="{{0,10},{0,45},{1,-10},{0.6,0}}"/>
+            </Window>
+
+            <Window name="saveButton" type="Button">
+                <Property name="Area" value="{{0,10},{0.62,0},{1,-10},{0.62,40}}"/>
+                <Property name="Text" value="Сохранить"/>
+            </Window>
+
+            <Window name="loadButton" type="Button">
+                <Property name="Area" value="{{0,10},{0.68,0},{1,-10},{0.68,40}}"/>
+                <Property name="Text" value="Загрузить"/>
+            </Window>
+        </Window>
+
+        <Window name="previewButton" type="Button">
+            <Property name="Area" value="{{0.4,0},{0.9,0},{0.6,0},{0.95,0}}"/> <Property name="Text" value="ПРЕДПРОСМОТР"/>
+            <Property name="AlwaysOnTop" value="true"/>
+        </Window>
+
+        <Window name="fileWindowRoot" type="DefaultWindow">
+            <Property name="Area" value="{{0,0},{0,0},{1,0},{1,0}}"/>
+            <Property name="Visible" value="false"/>
+            <Property name="AlwaysOnTop" value="true"/>
+
+             <Window name="Blocker" type="DefaultWindow">
+                 <Property name="Area" value="{{0,0},{0,0},{1,0},{1,0}}"/>
+                 <Property name="Alpha" value="0.5"/> 
+            </Window>
+
+            <Window name="fileWindow" type="FrameWindow">
+                <Property name="Area" value="{{0.3,0},{0.3,0},{0.7,0},{0.6,0}}"/> <Property name="Text" value="Управление файлом"/>
+                <Property name="CloseButtonEnabled" value="true"/>
+                
+                <Window name="fileName" type="Editbox">
+                    <Property name="Area" value="{{0.1,0},{0.2,0},{0.9,0},{0.35,0}}"/>
+                </Window>
+                
+                <Window name="confirmFile" type="Button">
+                    <Property name="Area" value="{{0.1,0},{0.6,0},{0.45,0},{0.8,0}}"/>
+                    <Property name="Text" value="ОК"/>
+                </Window>
+                
+                <Window name="cancelFile" type="Button">
+                    <Property name="Area" value="{{0.55,0},{0.6,0},{0.9,0},{0.8,0}}"/>
+                    <Property name="Text" value="Отмена"/>
+                </Window>
+            </Window>
+        </Window>
+
+        <Window name="tipWindow" type="FrameWindow">
+            <Property name="Area" value="{{0.35,0},{0.4,0},{0.65,0},{0.6,0}}"/>
+            <Property name="Visible" value="false"/>
+            <Property name="Text" value="Сообщение"/>
+            <Property name="AlwaysOnTop" value="true"/>
+            
+            <Window name="tipText" type="StaticText">
+                 <Property name="Area" value="{{0.1,0},{0.2,0},{0.9,0},{0.6,0}}"/>
+                 <Property name="FrameEnabled" value="false"/>
+                 <Property name="HorzFormatting" value="CentreAligned"/>
+            </Window>
+            
+            <Window name="tipOk" type="Button">
+                <Property name="Area" value="{{0.3,0},{0.7,0},{0.7,0},{0.9,0}}"/>
+                <Property name="Text" value="Понятно"/>
+            </Window>
+        </Window>
+
+        <Window name="deleteWindow" type="FrameWindow">
+            <Property name="Area" value="{{0.3,0},{0.4,0},{0.7,0},{0.6,0}}"/>
+            <Property name="Visible" value="false"/>
+            <Property name="Text" value="Подтверждение"/>
+            <Property name="AlwaysOnTop" value="true"/>
+
+             <Window name="deleteText" type="StaticText">
+                 <Property name="Area" value="{{0.1,0},{0.1,0},{0.9,0},{0.5,0}}"/>
+                 <Property name="Text" value="Вы уверены, что хотите удалить?"/>
+                 <Property name="FrameEnabled" value="false"/>
+                 <Property name="HorzFormatting" value="CentreAligned"/>
+            </Window>
+
+            <Window name="yesDelete" type="Button">
+                <Property name="Area" value="{{0.1,0},{0.6,0},{0.45,0},{0.85,0}}"/>
+                <Property name="Text" value="Да"/>
+            </Window>
+
+            <Window name="noDelete" type="Button">
+                <Property name="Area" value="{{0.55,0},{0.6,0},{0.9,0},{0.85,0}}"/>
+                <Property name="Text" value="Нет"/>
+            </Window>
+        </Window>
+        
+        <Window name="nameWindow" type="FrameWindow">
+            <Property name="Area" value="{{0.3,0},{0.4,0},{0.7,0},{0.65,0}}"/>
+            <Property name="Visible" value="false"/>
+            <Property name="Text" value="Введите имя"/>
+            <Property name="AlwaysOnTop" value="true"/>
+            
+             <Window name="inputName" type="Editbox">
+                <Property name="Area" value="{{0.1,0},{0.3,0},{0.9,0},{0.5,0}}"/>
+            </Window>
+
+            <Window name="okName" type="Button">
+                <Property name="Area" value="{{0.1,0},{0.6,0},{0.45,0},{0.85,0}}"/>
+                <Property name="Text" value="ОК"/>
+            </Window>
+
+            <Window name="cancelName" type="Button">
+                <Property name="Area" value="{{0.55,0},{0.6,0},{0.9,0},{0.85,0}}"/>
+                <Property name="Text" value="Отмена"/>
+            </Window>
+        </Window>
+
+    </Window>
+</GUILayout>
